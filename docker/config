@@ -1,0 +1,10 @@
+docker_bin=
+docker_host=
+compose_bin=
+docker_tls_verify=0
+docker_cert_path=
+show_all=1
+log_lines=200
+redact_secrets=1
+allow_prune=1
+allow_remove=1

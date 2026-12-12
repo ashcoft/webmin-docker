@@ -1,0 +1,46 @@
+<header>Docker module</header>
+
+<p>
+This module manages the Docker daemon on this system, or on a remote host
+configured with <tt>docker -H</tt>.
+</p>
+
+<h3>Containers</h3>
+<p>
+The <b>Containers</b> tab lists containers and lets you start, stop,
+restart, pause, unpause and remove them. Use the <b>Logs</b> and
+<b>Inspect</b> links for details.
+</p>
+
+<h3>Images</h3>
+<p>
+The <b>Images</b> tab lists local images and can pull a new image or prune
+unused images.
+</p>
+
+<h3>Compose</h3>
+<p>
+The <b>Compose</b> tab lists Compose projects reported by
+<tt>docker compose ls</tt>. Only projects that Docker already knows about
+can be managed, and their configuration files are validated before use.
+</p>
+
+<h3>System</h3>
+<p>
+The <b>System</b> tab shows client and server versions, disk usage and
+prune actions.
+</p>
+
+<h3>Configuration</h3>
+<p>
+Use <b>Module configuration</b> to set the path to the Docker command, a
+remote Docker host, TLS options, default log lines and whether prune and
+remove actions are allowed.
+</p>
+
+<h3>Security</h3>
+<p>
+Every value that reaches the Docker command line is validated against a
+strict allowlist. Commands are executed without a shell. Per-user access
+can be limited with the module's ACL options.
+</p>

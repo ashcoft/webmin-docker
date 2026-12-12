@@ -1,0 +1,13 @@
+line1=Docker connection,11
+docker_bin=Path to the docker command,0,Default (auto-detect)
+docker_host=Docker host (docker -H),0,Default (local socket)
+compose_bin=Path to the docker compose command,0,Default (docker compose)
+docker_tls_verify=Verify TLS certificates for a remote Docker host?,1,1-Yes,0-No
+docker_cert_path=Docker TLS certificate directory,0,Default (DOCKER_CERT_PATH)
+line2=Display,11
+show_all=Show stopped containers by default?,1,1-Yes,0-No
+log_lines=Default number of log lines,0,200
+redact_secrets=Hide secret-like environment values in Inspect?,1,1-Yes,0-No
+line3=Safety,11
+allow_prune=Allow prune actions?,1,1-Yes,0-No
+allow_remove=Allow remove actions?,1,1-Yes,0-No

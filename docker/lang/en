@@ -1,0 +1,104 @@
+module_name=Docker
+nav_containers=Containers
+nav_images=Images
+nav_compose=Compose
+nav_system=System
+
+index_title=Docker Containers
+index_version=Docker $1
+index_error=Could not talk to Docker: $1
+index_config_hint=Check the docker command and host in the module configuration.
+config_link=Module configuration
+
+summary_containers=Containers
+summary_running=Running
+summary_paused=Paused
+summary_images=Images
+summary_disk=Disk usage
+
+filter_all=Show all
+filter_running=Show running
+filter_refresh=Refresh
+
+th_name=Name
+th_image=Image
+th_state=State
+th_status=Status
+th_ports=Ports
+th_actions=Actions
+th_repository=Repository
+th_tag=Tag
+th_id=ID
+th_size=Size
+th_created=Created
+th_type=Type
+th_total=Total
+th_active=Active
+th_reclaimable=Reclaimable
+th_project=Project
+th_config=Config file
+
+act_start=Start
+act_stop=Stop
+act_restart=Restart
+act_pause=Pause
+act_unpause=Unpause
+act_kill=Kill
+act_remove=Remove
+act_logs=Logs
+act_inspect=Inspect
+act_up=Up
+act_down=Down
+act_pull=Pull
+
+confirm_remove=Remove this container? This cannot be undone.
+confirm_remove_image=Remove this image? This cannot be undone.
+confirm_prune=Prune unused Docker data? This cannot be undone.
+confirm_down=Bring this Compose project down? Its containers will be removed.
+
+msg_action=Action "$1" completed.
+msg_action_on=Action "$1" completed for "$2".
+
+logs_title=Logs: $1
+logs_back=Back to containers
+logs_lines=Lines
+logs_auto=Auto-refresh every 5 seconds
+logs_refresh=Refresh
+logs_empty=(no output)
+
+inspect_title=Inspect: $1
+inspect_redacted=Secret-like environment values are hidden. Disable redaction in the module configuration to see them.
+
+images_title=Docker Images
+images_pull=Pull an image
+images_ref=Image reference
+images_pull_btn=Pull
+images_prune=Prune images
+images_prune_mode=Prune mode
+images_prune_dangling=Dangling only
+images_prune_all=All unused
+images_prune_btn=Prune
+
+compose_title=Compose Projects
+compose_unavailable=Docker Compose is not available.
+compose_none=No Compose projects found.
+
+system_title=Docker System
+system_client=Client
+system_server=Server
+system_prune=Prune
+system_prune_images=Dangling images
+system_prune_images_all=All unused images
+system_prune_containers=Stopped containers
+system_prune_builder=Build cache
+system_prune_system=System prune
+
+acl_manage=Can start, stop, restart and pause containers?
+acl_remove=Can remove containers and images, and prune?
+acl_compose=Can manage Compose projects?
+
+err_invalid=Invalid request.
+err_readonly=This Webmin session is in read-only mode.
+err_denied=You do not have permission for this action.
+err_docker_missing=The Docker command was not found. Install Docker or set its path in the module configuration.
+err_action=Action failed: $1

@@ -1,0 +1,7 @@
+desc=Docker
+category=servers
+longdesc=Manage Docker containers, images and Compose projects from Webmin.
+depends=2.000
+syslog=1
+readonly=1
+version=0.1.0
